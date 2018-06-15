@@ -1,1 +1,1 @@
-# The Meya.ai Knowledge Base
+The Meya.ai Knowledge Base
